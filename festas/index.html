@@ -776,7 +776,7 @@ footer .zuppy-social-links a{color:#FFFFFF!important;}
 </style>
 
 <style id="festas-lanche-ajustes">
-.festas-desenho-lanche{background:#8FD34F!important;align-self:start;}
+.festas-desenho-lanche{background:#8FD34F!important;}
 .festas-desenho-hero h1,.festas-desenho-hero p,.festas-desenho-precos h2,.festas-desenho-lanche h2,.festas-desenho-lanche-interior h3{text-align:center!important;}
 .festas-desenho-lanche-interior .festas-desenho-bolo{font-size:1.25rem!important;font-weight:900!important;text-align:center!important;line-height:1.25;margin:26px 0 0!important;color:#29223F;}
 .festas-desenho-hero:after{content:"✦  ✳  ✦";display:block;color:#E75BB7;letter-spacing:16px;font-size:24px;margin-top:15px;}
@@ -797,6 +797,17 @@ footer .zuppy-social-links a{color:#FFFFFF!important;}
 .festas-desenho-lanche-interior li:last-child{grid-column:1/-1;max-width:calc(50% - 6px);width:100%;justify-self:center;}
 
 .festas-desenho-lanche-interior li:last-child{grid-column:1/-1;}
+</style>
+<style id="festas-lanche-tamanho">
+.festas-desenho-lanche-interior ul{gap:14px 8px;}
+.festas-desenho-lanche-interior li{font-size:clamp(.76rem,3.25vw,1.15rem);min-height:52px;}
+.festas-desenho-lanche-interior li:last-child{max-width:none;width:auto;min-width:calc(50% - 6px);padding-left:18px;padding-right:18px;}
+@media(min-width:761px){
+.festas-desenho-lanche-interior{display:flex;flex-direction:column;justify-content:space-between;}
+.festas-desenho-lanche-interior ul{gap:16px 12px;}
+.festas-desenho-lanche-interior li{font-size:clamp(.95rem,1.4vw,1.15rem);min-height:58px;}
+.festas-desenho-lanche-interior .festas-desenho-bolo{font-size:clamp(1.15rem,1.7vw,1.3rem)!important;}
+}
 </style>
 </head>
 <body class="zuppy-page-4">
